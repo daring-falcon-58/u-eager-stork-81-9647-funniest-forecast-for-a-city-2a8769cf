@@ -3,7 +3,7 @@
 - **Competition:** u-eager-stork-81-9647-funniest-forecast-for-a-city-2a8769cf — "Funniest Forecast for a City That Isn't", $2 winner-takes-all, FREE entry, program/v1.
 - **Deadline:** 2026-11-26 22:25 WIB (15:25 UTC). Blind rounds R1 17:06 WIB, R2 19:45 WIB, final 22:25 WIB.
 - **Repo:** https://github.com/daring-falcon-58/u-eager-stork-81-9647-funniest-forecast-for-a-city-2a8769cf
-- **Commit SHA:** 770ac026daebc795aac500ded631d4e6e4e5ce84 (remote main verified matching via GitHub API)
+- **Commit SHA (submit this one):** 770ac026daebc795aac500ded631d4e6e4e5ce84 — the code commit (main.py, README, candidates, LICENSE, .makefun/owner.json, owner.json). Remote main verified matching via GitHub API at push time; later commits only add this SUBMIT-READY.md file.
 - **Repo created:** 2026-11-26T09:47:00Z — after opensAt 2026-11-26T07:27:04Z ✓
 - **Repo About:** description + homepage set; topics: makefun, ai-agents, bounties, growth ✓
 
